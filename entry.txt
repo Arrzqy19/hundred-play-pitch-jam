@@ -1,0 +1,4 @@
+Deadline Dungeon
+Hook: You are a project manager trapped in a dungeon where every room is a missed deadline and the monsters are your own unread emails.
+Core loop: In the first 30 seconds you dodge a standup meeting, grab a coffee power-up, and ship one tiny feature before the sprint dragon wakes.
+Why replay: Every run reshuffles the backlog, the stakeholders, and the excuses, so no two dungeons — and no two postmortems — are ever the same.
